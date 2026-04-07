@@ -1,0 +1,68 @@
+{
+  "name": "AutoApplyLog",
+  "type": "object",
+  "properties": {
+    "job_title": {
+      "type": "string",
+      "description": "Job title applied to"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "job_id": {
+      "type": "string",
+      "description": "Reference to Job entity"
+    },
+    "application_id": {
+      "type": "string",
+      "description": "Reference to Application entity"
+    },
+    "resume_title": {
+      "type": "string",
+      "description": "Resume version used"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "Match score at time of apply"
+    },
+    "consent_mode": {
+      "type": "string",
+      "description": "Consent mode used: manual, semi_auto, full_auto"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "blocked_consent",
+        "blocked_score",
+        "blocked_blacklist",
+        "blocked_rate_limit",
+        "cancelled",
+        "pending_review"
+      ],
+      "description": "Outcome of the auto-apply attempt"
+    },
+    "block_reason": {
+      "type": "string",
+      "description": "Why the application was blocked (if applicable)"
+    },
+    "fields_filled": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Form fields that were mapped/filled"
+    },
+    "applied_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp of application"
+    }
+  },
+  "required": [
+    "job_title",
+    "company",
+    "status"
+  ]
+}

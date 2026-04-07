@@ -1,0 +1,54 @@
+{
+  "name": "InterviewPrep",
+  "type": "object",
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "description": "Reference to the Application"
+    },
+    "job_title": {
+      "type": "string",
+      "description": "Job title for context"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "suggested_answer": {
+            "type": "string"
+          },
+          "difficulty": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Interview questions with suggested answers"
+    },
+    "tips": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Interview tips for this role"
+    },
+    "company_research": {
+      "type": "string",
+      "description": "AI-generated company research notes"
+    }
+  },
+  "required": [
+    "job_title",
+    "company"
+  ]
+}

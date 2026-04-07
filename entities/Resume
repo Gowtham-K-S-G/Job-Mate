@@ -1,0 +1,84 @@
+{
+  "name": "Resume",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Resume title or name"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "Uploaded resume file URL"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Candidate full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Candidate email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Candidate phone"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Professional summary extracted from resume"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of extracted skills"
+    },
+    "experience_years": {
+      "type": "number",
+      "description": "Total years of experience"
+    },
+    "education": {
+      "type": "string",
+      "description": "Education summary"
+    },
+    "work_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Work history entries"
+    },
+    "ats_score": {
+      "type": "number",
+      "description": "Overall ATS compatibility score (0-100)"
+    },
+    "ats_feedback": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ATS improvement suggestions"
+    },
+    "is_primary": {
+      "type": "boolean",
+      "description": "Whether this is the primary resume"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

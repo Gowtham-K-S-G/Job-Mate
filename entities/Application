@@ -1,0 +1,67 @@
+{
+  "name": "Application",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "Reference to the Job entity"
+    },
+    "resume_id": {
+      "type": "string",
+      "description": "Reference to the Resume used"
+    },
+    "job_title": {
+      "type": "string",
+      "description": "Job title for quick display"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name for quick display"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Ready",
+        "Applied",
+        "Interview",
+        "Offer",
+        "Rejected",
+        "Withdrawn"
+      ],
+      "description": "Application status"
+    },
+    "applied_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date application was submitted"
+    },
+    "cover_letter": {
+      "type": "string",
+      "description": "AI-generated or custom cover letter"
+    },
+    "notes": {
+      "type": "string",
+      "description": "User notes about this application"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "Match score at time of application"
+    },
+    "follow_up_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Scheduled follow-up date"
+    },
+    "interview_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Interview date if scheduled"
+    }
+  },
+  "required": [
+    "job_title",
+    "company",
+    "status"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Job",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Job title"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "location": {
+      "type": "string",
+      "description": "Job location"
+    },
+    "job_type": {
+      "type": "string",
+      "enum": [
+        "Full-time",
+        "Part-time",
+        "Contract",
+        "Freelance",
+        "Internship"
+      ],
+      "description": "Employment type"
+    },
+    "salary_range": {
+      "type": "string",
+      "description": "Salary range"
+    },
+    "description": {
+      "type": "string",
+      "description": "Full job description"
+    },
+    "required_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Required skills for the job"
+    },
+    "experience_required": {
+      "type": "number",
+      "description": "Minimum years of experience required"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "AI-calculated match score against user resume (0-100)"
+    },
+    "match_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Reasons for the match score"
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Original job posting URL"
+    },
+    "domain": {
+      "type": "string",
+      "description": "Job domain/industry"
+    },
+    "posted_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the job was posted"
+    }
+  },
+  "required": [
+    "title",
+    "company"
+  ]
+}

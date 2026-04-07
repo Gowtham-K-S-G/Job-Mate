@@ -1,0 +1,72 @@
+{
+  "name": "LinkedInProfile",
+  "type": "object",
+  "properties": {
+    "linkedin_url": {
+      "type": "string",
+      "description": "LinkedIn profile URL"
+    },
+    "headline": {
+      "type": "string",
+      "description": "LinkedIn headline"
+    },
+    "summary": {
+      "type": "string",
+      "description": "LinkedIn about/summary"
+    },
+    "current_company": {
+      "type": "string"
+    },
+    "current_role": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "work_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "education": {
+      "type": "string"
+    },
+    "connections_count": {
+      "type": "number",
+      "description": "Number of LinkedIn connections"
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "linkedin_url"
+  ]
+}

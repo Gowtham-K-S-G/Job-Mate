@@ -1,0 +1,54 @@
+{
+  "name": "ConnectionRequest",
+  "type": "object",
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "description": "Related application"
+    },
+    "recruiter_name": {
+      "type": "string"
+    },
+    "recruiter_title": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string",
+      "description": "AI-generated connection message"
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "professional",
+        "friendly",
+        "concise"
+      ],
+      "description": "Message tone"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent",
+        "accepted",
+        "ignored"
+      ],
+      "description": "Status of the connection request"
+    },
+    "sent_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "company",
+    "message",
+    "status"
+  ]
+}

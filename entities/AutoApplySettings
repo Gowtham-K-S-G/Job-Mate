@@ -1,0 +1,73 @@
+{
+  "name": "AutoApplySettings",
+  "type": "object",
+  "properties": {
+    "consent_mode": {
+      "type": "string",
+      "enum": [
+        "manual",
+        "semi_auto",
+        "full_auto"
+      ],
+      "description": "Tiered consent mode: manual, semi_auto, or full_auto"
+    },
+    "auto_apply_enabled": {
+      "type": "boolean",
+      "description": "Master switch for auto-apply"
+    },
+    "min_match_score": {
+      "type": "number",
+      "description": "Minimum ATS/match score threshold (e.g. 70)"
+    },
+    "max_applications_per_day": {
+      "type": "number",
+      "description": "Rate limit: max applications per day"
+    },
+    "preferred_roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Allowed job titles/roles"
+    },
+    "preferred_locations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Allowed locations"
+    },
+    "salary_min": {
+      "type": "number",
+      "description": "Minimum acceptable salary"
+    },
+    "salary_max": {
+      "type": "number",
+      "description": "Maximum acceptable salary"
+    },
+    "company_blacklist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Companies to never apply to"
+    },
+    "company_whitelist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Companies to prioritize"
+    },
+    "preferred_job_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Full-time, Part-time, Contract, etc."
+    }
+  },
+  "required": [
+    "consent_mode"
+  ]
+}
